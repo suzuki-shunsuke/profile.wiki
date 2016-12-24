@@ -4,4 +4,4 @@
 もっとも、書く時間がもったいないこともあり、あまり書けていませんが。
 
 [*-wayという名前のリポジトリ](https://github.com/suzuki-shunsuke?utf8=%E2%9C%93&tab=repositories&q=-way&type=&language=)がそれです。
-また、設定ファイルを管理するリポジトリ(*.conf)のissueやwikiを使っている場合もあります。
+また、[設定ファイルを管理するリポジトリ](https://github.com/suzuki-shunsuke?utf8=%E2%9C%93&tab=repositories&q=.conf&type=&language=)のissueやwikiを使っている場合もあります。
