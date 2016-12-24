@@ -9,5 +9,5 @@ OSSのライブラリ・フレームワークを時々作ったりします。
   * 一時ファイルに一覧を出力し、エディタで削除するイメージ(コンテナ)を選択するコマンドラインツール
 * [pysigma](https://github.com/pysigma): Pythonの汎用的なバリデーションフレームワーク。永遠に未完成
 * [payjp_wrapper](https://github.com/suzuki-shunsuke/payjp_wrapper): [pay.jpの公式 Python ライブラリ](https://github.com/payjp/payjp-python)のラッパー
-  * 公式ライブラリが明らかに pythonic ではなかったのでラッパーを書いた
+  * 公式ライブラリが明らかに pythonic ではなかった(CのコードをそのままPythonにした感じだった)のでラッパーを書いた
   * APIの失敗を例外として処理するようにした
