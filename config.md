@@ -7,5 +7,4 @@
 1つのリポジトリで管理してしまったほうが楽な側面もある気はするのですが、
 **本質的にそれらは独立したコードであり、同じリポジトリで管理すべきではない**と思っているからです。
 
-[*.confというリポジトリ名のものが多い](https://github.com/suzuki-shunsuke?utf8=%E2%9C%93&tab=repositories&q=conf&type=&language=)です(命名規則は統一すべきですが、統一できてないリポジトリもあるかと思います)。
-
+[*.confというリポジトリ名のもの](https://github.com/suzuki-shunsuke?utf8=%E2%9C%93&tab=repositories&q=conf&type=&language=)がそれです(ansible-*-confはansibleのロールであり、別物です)。
