@@ -1,4 +1,4 @@
-Ansibleのロールやモジュールを Ansible Galaxyで公開しています。
+Ansibleのロールやモジュールを [Ansible Galaxyで公開](https://galaxy.ansible.com/suzuki-shunsuke/)しています。
 各リポジトリのREADMEやコメントは英語で書かれています。
 VagrantとTravis CIを用いてテストしています。
 [ansible-*](ansible-)という名前のリポジトリがそれです。
