@@ -2,7 +2,10 @@ Ansibleのロールやモジュールを Ansible Galaxyで公開しています�
 各リポジトリのREADMEやコメントは英語で書かれています。
 VagrantとTravis CIを用いてテストしています。
 [ansible-*](ansible-)という名前のリポジトリがそれです。
-大部分はロールですが、2つほどモジュールも作っています。
+
+## モジュールの開発
+
+大部分はロールですが、2つほどモジュールも作っています。  
 モジュールの開発に関する情報は公式も含めて非常に少ないので苦労しました([stackoverflowで質問しました](http://stackoverflow.com/questions/40021547/i-have-copied-the-ansible-copy-module-to-the-project-but-the-copied-module-doe))。
 
 * [ansible-go-module](https://github.com/suzuki-shunsuke/ansible-go-module): goのモジュールをインストールするモジュール
