@@ -1,5 +1,5 @@
 OSSのライブラリ・フレームワークを時々作ったりします。
-今現在開発中のものはないです。
+今現在開発中のものはないです(AnsibleのロールやDockerfileなどは除く)。
 
 * [sqlalchemy-validation](https://github.com/suzuki-shunsuke/sqlalchemy-validation)
   * Pythonの SQLAlchemyというQRマッパーにバリデーション機能を付与したフレームワーク
