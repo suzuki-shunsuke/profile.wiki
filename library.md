@@ -18,7 +18,7 @@ OSSのライブラリ・フレームワーク・コマンドラインツール�
   * zshのhookを利用して動的にssh_configを探して -F オプションで指定するコマンドラインツール
   * シェルスクリプト
   * zshのみサポート
-* [ghsrc](https://github.com/suzuki-shunsuke/dirssh)
+* [ghsrc](https://github.com/suzuki-shunsuke/ghsrc)
   * GitHubでホスティングされているファイルを取得するコマンドラインツール
   * Go製
   * Goの勉強がてら作ってみた初めてのGoプログラム
