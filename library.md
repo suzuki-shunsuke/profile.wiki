@@ -1,5 +1,4 @@
-OSSのライブラリ・フレームワークを時々作ったりします。
-今現在開発中のものはないです(AnsibleのロールやDockerfileなどは除く)。
+OSSのライブラリ・フレームワーク・コマンドラインツールを時々作ったりします。
 
 * [sqlalchemy-validation](https://github.com/suzuki-shunsuke/sqlalchemy-validation)
   * Pythonの SQLAlchemyというQRマッパーにバリデーション機能を付与したフレームワーク
@@ -11,3 +10,15 @@ OSSのライブラリ・フレームワークを時々作ったりします。
 * [payjp_wrapper](https://github.com/suzuki-shunsuke/payjp_wrapper): [pay.jpの公式 Python ライブラリ](https://github.com/payjp/payjp-python)のラッパー
   * 公式ライブラリが明らかに pythonic ではなかった(CのコードをそのままPythonにした感じだった)のでラッパーを書いた
   * APIの失敗を例外として処理するようにした
+* [ssh-seed](https://github.com/suzuki-shunsuke/ssh-seed)
+  * sshの鍵及びそのパスフレーズをまとめて生成し、SSHエージェントに登録してくれるコマンドラインツール
+  * Node製
+  * [npmで公開](https://www.npmjs.com/package/ssh-seed)
+* [dirssh](https://github.com/suzuki-shunsuke/dirssh)
+  * zshのhookを利用して動的にssh_configを探して -F オプションで指定するコマンドラインツール
+  * シェルスクリプト
+  * zshのみサポート
+* [ghsrc](https://github.com/suzuki-shunsuke/dirssh)
+  * GitHubでホスティングされているファイルを取得するコマンドラインツール
+  * Go製
+  * Goの勉強がてら作ってみた初めてのGoプログラム
