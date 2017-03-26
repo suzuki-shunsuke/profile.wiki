@@ -5,6 +5,7 @@ OSSのライブラリ・フレームワーク・コマンドラインツール�
 * [cht](https://github.com/suzuki-shunsuke/ghscr)
   * Python製CLIツール
   * Slackのincoming webhooksを使って直前のコマンドが終了した際に通知
+  * [pypiで公開](https://pypi.python.org/pypi/cht)
 * [ghscr](https://github.com/suzuki-shunsuke/ghscr)
   * Go製CLIツール
   * GitHubでホスティングされているファイルを取得
