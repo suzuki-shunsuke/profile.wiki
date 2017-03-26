@@ -11,6 +11,7 @@ OSSのライブラリ・フレームワーク・コマンドラインツール�
   * Go製CLIツール
   * GitHubでホスティングされているファイルを取得
   * Goの勉強がてら作ってみた初めてのGoプログラム
+  * [[ghscr 紹介]]
 * [dirssh](https://github.com/suzuki-shunsuke/dirssh)
   * CLIツール(シェルスクリプト)
   * zshのhookを利用して動的にssh_configを探して -F オプションで指定
