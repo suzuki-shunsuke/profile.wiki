@@ -21,7 +21,7 @@ $ curl -L https://raw.githubusercontent.com/pyenv/pyenv-installer/master/bin/pye
 ghscrを使うと次のようになります
 
 ```
-$ ghscr run pyenv/pyenv-installer bin/pyenv-installer | bash
+$ ghscr get pyenv/pyenv-installer bin/pyenv-installer | bash
 ```
 
 短いしこれならそらで手打ちできる気がします。
@@ -29,13 +29,13 @@ $ ghscr run pyenv/pyenv-installer bin/pyenv-installer | bash
 master以外から取得したい場合、
 
 ```
-$ ghscr run <ユーザー名>/<リポジトリ名>/<ブランチ、タグ、リビジョン番号> <リポジトリのルートから目的のファイルへの相対パス>
+$ ghscr get <ユーザー名>/<リポジトリ名>/<ブランチ、タグ、リビジョン番号> <リポジトリのルートから目的のファイルへの相対パス>
 ```
 
 または
 
 ```
-$ ghscr run <ユーザー名>/<リポジトリ名>/<ブランチ、タグ、リビジョン番号>/<リポジトリのルートから目的のファイルへの相対パス>
+$ ghscr get <ユーザー名>/<リポジトリ名>/<ブランチ、タグ、リビジョン番号>/<リポジトリのルートから目的のファイルへの相対パス>
 ```
 
 となります。
