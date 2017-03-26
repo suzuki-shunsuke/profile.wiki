@@ -16,6 +16,7 @@ OSSのライブラリ・フレームワーク・コマンドラインツール�
   * CLIツール(シェルスクリプト)
   * zshのhookを利用して動的にssh_configを探して -F オプションで指定
   * zshのみサポート
+  * [[dirssh 紹介]]
 * [ssh-seed](https://github.com/suzuki-shunsuke/ssh-seed)
   * Node製CLIツール
   * sshの鍵及びそのパスフレーズをまとめて生成し、SSHエージェントに登録
