@@ -1,6 +1,10 @@
 ansibleのplaybookなどをリポジトリで管理する場合、ssh configファイル(以下sshcfg)も一緒に管理すべきです。
 ansibleやvagrant, packerやfabricと言ったsshを使うツールは参照するsshcfgのパスを設定できます。
 それらのコードを管理するリポジトリでsshcfgも管理し、それを参照するようにすべきです。
+
+> ##### Note
+> 要件によっては一緒に管理しないほうが良い・出来ないのかもしれませんが、深く考えないでおきます。
+
 sshコマンドでは-Fオプションでsshcfgを指定できますが、sshするたびに-Fオプションを指定するのは面倒です。
 sshcfgと同じディレクトリでsshコマンドを叩くならまだしも、サブディレクトリで
 
@@ -30,6 +34,7 @@ export DIRSSH_ALIAS=ssh
 
 ## zshのみ対応(bash, fishなど非対応)
 
-bashにはzshみたいなフックの機構がないらしいですね。trapを使えば出来るとか出来ないとか(深く調べてない)。
+チームで共有するという観点で言うとzshにしか対応していないのは辛いです。
+bashにはzshみたいなフックの機構がないらしいです。trapを使えば出来るとか出来ないとか(深く調べてない)。
 
 https://superuser.com/questions/175799/does-bash-have-a-hook-that-is-run-before-executing-a-command
