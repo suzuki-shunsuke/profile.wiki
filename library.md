@@ -22,6 +22,7 @@ OSSのライブラリ・フレームワーク・コマンドラインツール�
   * sshの鍵及びそのパスフレーズをまとめて生成し、SSHエージェントに登録
   * プロジェクトのSSH鍵の管理に使える
   * [npmで公開](https://www.npmjs.com/package/ssh-seed)
+  * [[ssh-seed 紹介]]
 * [dckrm](https://github.com/suzuki-shunsuke/dckrm)
   * CLIツール(シェルスクリプト)
   * Dockerのイメージやコンテナを削除するユーティリティ
