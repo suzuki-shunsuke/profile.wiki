@@ -2,6 +2,8 @@ OSSのライブラリ・フレームワーク・コマンドラインツール�
 
 大体新しい順
 
+* [exvar.py](https://github.com/suzuki-shunsuke/exvar.py)
+  * Python製CLIツール
 * [cht](https://github.com/suzuki-shunsuke/ghscr)
   * Python製CLIツール
   * Slackのincoming webhooksを使って直前のコマンドが終了した際に通知
