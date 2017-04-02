@@ -7,6 +7,7 @@ OSSのライブラリ・フレームワーク・コマンドラインツール�
   * gitで管理しにくい設定を管理するためのフレームワーク
   * [pypiで公開](https://pypi.python.org/pypi/exvar)
   * 出来れば他の言語(Go, Ruby, Node)にも移植したい
+  * [[exvar.py 紹介]]
 * [cht](https://github.com/suzuki-shunsuke/ghscr)
   * Python製CLIツール
   * Slackのincoming webhooksを使って直前のコマンドが終了した際に通知
