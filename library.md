@@ -38,6 +38,7 @@ OSSのライブラリ・フレームワーク・コマンドラインツール�
   * SQLAlchemyというQRマッパーにバリデーション機能を付与
   * [pypiで公開](https://pypi.python.org/pypi/sqlalchemy_validation)
   * バリデーションルールを独自に追加したりできないのがイマイチ
+　　　　* [[sqlalchemy-validation 紹介]]
 * [pysigma](https://github.com/pysigma)
   * Pythonのフレームワーク
   * 汎用的なバリデーションフレームワーク
