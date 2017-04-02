@@ -33,6 +33,7 @@ OSSのライブラリ・フレームワーク・コマンドラインツール�
   * CLIツール(シェルスクリプト)
   * Dockerのイメージやコンテナを削除するユーティリティ
   * 一時ファイルに一覧を出力し、エディタで削除するイメージ(コンテナ)を選択
+  * [[dckrm 紹介]]
 * [sqlalchemy-validation](https://github.com/suzuki-shunsuke/sqlalchemy-validation)
   * Pythonのフレームワーク
   * SQLAlchemyというQRマッパーにバリデーション機能を付与
