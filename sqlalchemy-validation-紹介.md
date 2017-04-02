@@ -1,6 +1,6 @@
 PythonのORMであるSQLAlchemyのバリデーションフレームワークを以前作ったのでその紹介。
 
-* [sqlalchemy_validation | pypi ](https://pypi.python.org/pypi?%3Aaction=pkg_edit&name=sqlalchemy_validation)
+* [sqlalchemy_validation | pypi ](https://pypi.python.org/pypi/sqlalchemy_validation)
 * [sqlalchemy-validation | GitHub](https://github.com/minimum-core/sqlalchemy-validation)
 
 作ったものの拡張性とか柔軟性に欠けるかなと反省しています。
