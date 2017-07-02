@@ -2,6 +2,7 @@
 
 * [generator-ss-flask](https://github.com/suzuki-shunsuke/generator-ss-flask)
   * Dockerを使ってFlaskアプリケーションを開発するgenerator
+  * Flask以外のFW(DjangoやTornado)でも使える
 * [generator-ss-validate-commit-msg](https://github.com/suzuki-shunsuke/generator-ss-validate-commit-msg)
   * validate-commit-msgをインストールしてnpm scriptsを設定するだけのgenerator
   * しょぼいけど便利
