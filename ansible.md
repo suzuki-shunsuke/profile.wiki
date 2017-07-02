@@ -1,7 +1,7 @@
 Ansibleのロールやモジュールを [Ansible Galaxyで公開](https://galaxy.ansible.com/suzuki-shunsuke/)しています。
 各リポジトリのREADMEやコメントは英語で書かれています。
 VagrantとTravis CIを用いてテストしています。
-[ansible-*](https://github.com/suzuki-shunsuke?utf8=%E2%9C%93&tab=repositories&q=ansible-*&type=&language=)という名前のリポジトリがそれです。
+[ansible-*](https://github.com/suzuki-shunsuke?utf8=%E2%9C%93&tab=repositories&q=ansible-*&type=&language=)という名前のリポジトリがそれです。deprecatedにしたものも幾つかあるので注意。
 
 ## モジュールの開発
 
