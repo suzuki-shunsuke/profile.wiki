@@ -10,5 +10,6 @@ VagrantとTravis CIを用いてテストしています。
 モジュールの開発に関する情報は公式も含めて非常に少ないので苦労しました([stackoverflowで質問しました](http://stackoverflow.com/questions/40021547/i-have-copied-the-ansible-copy-module-to-the-project-but-the-copied-module-doe))。
 
 * [ansible-pyenv-module](https://github.com/suzuki-shunsuke/ansible-pyenv-module): pyenv install だけでなく、uninstall, versions, globalなどをサポート
+* [ansible-gvm-module](https://github.com/suzuki-shunsuke/ansible-gvm-module)
 * [ansible-go-module](https://github.com/suzuki-shunsuke/ansible-go-module): goのモジュールをインストールするモジュール
 * [ansible-ghq-module](https://github.com/suzuki-shunsuke/ansible-ghq-module): motemen/ghq を用いてリポジトリをクローンするモジュール
