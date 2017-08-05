@@ -2,6 +2,12 @@ OSSのライブラリ・フレームワーク・コマンドラインツール�
 
 大体新しい順
 
+* [japanese-holiday-api](https://github.com/suzuki-shunsuke/japanese-holiday-api)
+  * 日本の休日を取得するAPI
+  * 内閣府が提供するCSVを元にしている
+  * Go製(Goの勉強を兼ねて。Echoやgormを使っている)
+  * 実際に使うなら[Varnish](https://varnish-cache.org/)も使うと良いと思う
+  * TODO: APIのリファレンスを書く
 * [exvar.py](https://github.com/suzuki-shunsuke/exvar.py)
   * Python製CLIツール
   * gitで管理しにくい設定を管理するためのフレームワーク
