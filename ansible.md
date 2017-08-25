@@ -17,4 +17,4 @@ VagrantとTravis CIを用いてテストしています。
 
 ## 余談
 
-* 2017/08/25に初めて[PR](https://github.com/suzuki-shunsuke/ansible-pyenv/pull/14)をもらいました。やったね
+* [2017/08/25に初めてPRをもらった記念カキコ](https://github.com/suzuki-shunsuke/ansible-pyenv/pull/14)
