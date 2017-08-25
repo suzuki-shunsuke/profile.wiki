@@ -14,3 +14,7 @@ VagrantとTravis CIを用いてテストしています。
 * [ansible-gvm-module](https://github.com/suzuki-shunsuke/ansible-gvm-module)
 * [ansible-go-module](https://github.com/suzuki-shunsuke/ansible-go-module): goのモジュールをインストールするモジュール
 * [ansible-ghq-module](https://github.com/suzuki-shunsuke/ansible-ghq-module): motemen/ghq を用いてリポジトリをクローンするモジュール
+
+## 余談
+
+* 2017/08/25に初めて[PR](https://github.com/suzuki-shunsuke/ansible-pyenv/pull/14)をもらいました。やったね
