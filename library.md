@@ -2,6 +2,9 @@ OSSのライブラリ・フレームワーク・コマンドラインツール�
 
 大体新しい順
 
+* [rterror](https://github.com/suzuki-shunsuke/rterror)
+  * 初めてのGoパッケージ
+  * ランタイムエラーをハンドリングするためのシンプルなパッケージ
 * [japanese-holiday-api](https://github.com/suzuki-shunsuke/japanese-holiday-api)
   * 日本の休日を取得するAPI
   * 内閣府が提供するCSVを元にしている
