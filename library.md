@@ -2,6 +2,9 @@ OSSのライブラリ・フレームワーク・コマンドラインツール�
 
 大体新しい順
 
+* [git-rm-branch](https://github.com/suzuki-shunsuke/git-rm-branch)
+  * Go製CLIツール
+  * gitのブランチを削除するためのツール
 * [rterror](https://github.com/suzuki-shunsuke/rterror)
   * 初めてのGoパッケージ
   * ランタイムエラーをハンドリングするためのシンプルなパッケージ
