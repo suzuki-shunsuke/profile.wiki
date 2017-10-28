@@ -2,6 +2,11 @@ OSSのライブラリ・フレームワーク・コマンドラインツール�
 
 大体新しい順
 
+* [ryml](https://github.com/suzuki-shunsuke/ryml)
+  * node製CLIツール
+  * HTTPリクエストをcurlより手軽に実行するためのツール
+  * リクエストパラメータをYAMLで記述でき、頑張ってエスケープする必要もない
+  * 手軽にコマンドヒストリから前に実行したコマンドを呼び出せないのが難点
 * [git-rm-branch](https://github.com/suzuki-shunsuke/git-rm-branch)
   * Go製CLIツール
   * gitのブランチを削除するためのツール
