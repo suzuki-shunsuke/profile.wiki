@@ -1,5 +1,5 @@
 Ansibleのロールやモジュールを [Ansible Galaxyで公開](https://galaxy.ansible.com/suzuki-shunsuke/)しています。
-ダウンロード数などは[このページ](https://galaxy.ansible.com/list#/roles?page=1&page_size=20&users=suzuki-shunsuke&order=-download_count,name)が分かりやすいです。もっと使って欲しい(切ない)。
+ダウンロード数などは[このページ](https://galaxy.ansible.com/list#/roles?page=1&page_size=20&users=suzuki-shunsuke&order=-download_count,name)が分かりやすいです。
 各リポジトリのREADMEやコメントは英語で書かれています。
 VagrantとTravis CIを用いてテストしています。
 [ansible-*](https://github.com/suzuki-shunsuke?utf8=%E2%9C%93&tab=repositories&q=ansible-*&type=&language=)という名前のリポジトリがそれです。deprecatedにしたものも幾つかあるので注意。
